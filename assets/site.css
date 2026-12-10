@@ -1784,13 +1784,45 @@ footer {
    --------------------------------------------------------------- */
 
 .legal h2[id],
-.legal h3[id] {
+.legal h3[id],
+.legal h4[id] {
   scroll-margin-top: 5.5rem;
 }
 
 .is-app .legal h2[id],
-.is-app .legal h3[id] {
+.is-app .legal h3[id],
+.is-app .legal h4[id] {
   scroll-margin-top: 1rem;
+}
+
+/* Major part headings (Part A / B / C) in the privacy policy */
+.legal.has-parts .legal-part {
+  font-size: 1.45rem;
+  margin-top: 3.25rem;
+  margin-bottom: 0;
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--teal);
+  color: var(--ink);
+}
+
+.legal.has-parts .legal-part:first-of-type {
+  margin-top: 2.25rem;
+}
+
+.legal.has-parts h3 {
+  font-size: 1.25rem;
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.legal.has-parts .legal-part + h3 {
+  margin-top: 1.25rem;
+}
+
+.legal.has-parts h4 {
+  font-size: 1.02rem;
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
 }
 
 /* Table of contents */
@@ -1829,6 +1861,10 @@ footer {
 .legal-toc strong {
   display: block;
   margin-bottom: 0.35rem;
+}
+
+.legal-toc strong a {
+  color: var(--ink);
 }
 
 .legal-toc li {

@@ -94,7 +94,6 @@ re-check the 50%.** Baking the crop into the asset instead would be the region y
 width; if you do that, drop the `object-position` line.
 
 `.phone-fallback-content` is a mock conversation that only appears if `Dashboard.png` fails to load.
-(`assets/screenshot-placeholder.png` is the old, now unreferenced hero image.)
 
 **Never illustrate a screen the app does not have.** The availability diagram (`.slot-finder`) used to
 sit in the hero, where it read as an app screenshot; it now lives in `.match-panel` under the steps,
