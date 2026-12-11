@@ -3,7 +3,11 @@
 (function () {
   var PLAY =
     "https://play.google.com/store/apps/details?id=com.calendair.calendair_app";
-  var APP_STORE = "https://apps.apple.com/app/id6755298945";
+  var isGerman =
+    (document.documentElement.lang || "").toLowerCase().indexOf("de") === 0;
+  var APP_STORE = isGerman
+    ? "https://apps.apple.com/de/app/id6755298945"
+    : "https://apps.apple.com/app/id6755298945";
 
   var queryParams = new URLSearchParams(window.location.search);
   var fragmentParams = new URLSearchParams(
