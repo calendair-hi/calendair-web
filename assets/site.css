@@ -1415,6 +1415,35 @@ footer {
   color: var(--teal);
 }
 
+/* Compact app-download strip on standalone FAQ pages (hidden inside app WebView) */
+.faq-app-cta {
+  margin-top: 2.5rem;
+  padding: 1.5rem 1.75rem;
+  background: var(--grey-light);
+  border: 1px solid var(--card);
+  border-radius: var(--r-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+}
+
+.faq-app-cta h2 {
+  font-size: 1.15rem;
+  margin: 0 0 0.25rem;
+}
+
+.faq-app-cta p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--grey-dark);
+}
+
+.faq-app-cta .store-badges {
+  margin: 0;
+}
+
 /* -------------------------------------------------------------
    Invite landing
    ------------------------------------------------------------- */
@@ -1549,6 +1578,7 @@ footer {
 .is-app .how-it-works-section,
 .is-app .features-section,
 .is-app .cta-section,
+.is-app .faq-app-cta,
 .is-app footer,
 .is-app .breadcrumbs,
 .is-app .lang-switcher,

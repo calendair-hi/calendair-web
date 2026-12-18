@@ -1,5 +1,5 @@
 {
-  "name": "CalendAIr Web",
+  "name": "CalendAIr",
   "short_name": "CalendAIr",
   "icons": [
     {
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
+  "theme_color": "#00A3A5",
   "background_color": "#ffffff",
   "display": "standalone"
 }

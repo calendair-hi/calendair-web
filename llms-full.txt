@@ -1,0 +1,115 @@
+# CalendAIr (iOS & Android Mobile App) - Full Reference
+
+> CalendAIr ("Plan less. Meet more.") is a mobile meeting scheduling app for iOS and Android developed by CalendAIr H.I. UG (haftungsbeschränkt) in Düsseldorf, Germany. CalendAIr is used exclusively as a mobile app (calendair.de is the public landing page and FAQ). Users type a natural-language scheduling request in one sentence; CalendAIr checks connected calendars (Google Calendar, Microsoft Outlook, or Apple Calendar), suggests timeslots free for everyone invited, and creates the shared calendar event as soon as the first person accepts.
+
+- Download for iOS (App Store): https://apps.apple.com/app/id6755298945
+- Download for Android (Google Play): https://play.google.com/store/apps/details?id=com.calendair.calendair_app
+- Official Website (EN): https://calendair.de/
+- Official Website (DE): https://calendair.de/de/
+- Contact: support@calendair.de
+
+---
+
+## Product Overview
+
+### What Problem CalendAIr Solves
+Coordinating a meetup with friends or contacts usually involves group chats, polls, and back-and-forth messages asking "When are you free?". CalendAIr replaces that with one sentence, such as: "Two hours for coffee with Sarah next week."
+
+### How CalendAIr Works (3 Steps)
+1. **Connect your calendar**: Choose the calendar provider you use (Google Calendar, Microsoft Outlook / Office 365, or Apple Calendar). Within that account, select which calendar counts toward your availability (1 calendar on Free, up to 3 calendars with Premium).
+2. **Say what you want**: Write one sentence specifying who you want to meet, how long, and roughly when (for example: "Two hours for coffee with Sarah next week").
+3. **One confirmation and it is booked**: CalendAIr suggests time slots that are free for all invitees. As soon as the first invited person accepts a slot, the appointment is automatically added to the linked calendars.
+
+### Core Features
+- **Privacy by design**: To suggest a time slot, CalendAIr servers query your calendar provider's API and read when existing events start and end. Titles, notes, locations, and attendee lists of existing events are processed in memory and discarded; they are never stored in CalendAIr's databases. Meetings created inside CalendAIr (title, description, invitees) are stored so they can be shown to invitees and synced to calendars.
+- **Minimal AI exposure**: The AI only receives the single sentence you type to turn it into structured time windows. Your calendars, your existing events, and the people you invite are never sent to the AI.
+- **Supported calendar providers**: Google Calendar, Microsoft Outlook (Office 365), or Apple Calendar. Each user connects one provider account and picks which calendars inside it count for availability.
+- **Quick Meet with your circle**: Connect once with friends using a single-use invite code in the Friends tab, then start new meetups directly via Quick Meet without repeating email chains.
+- **EU hosting**: Core application servers and databases run in the EU in Frankfurt am Main (Amazon Web Services). Calendar credentials are stored with an additional layer of encryption.
+
+### Free vs. Premium
+- **Free**: 20 scheduling prompts per 30 days, 1 connected calendar, 1 invitee per meeting, includes ads (personalised only with user consent).
+- **Premium**: Removes the monthly prompt limit, supports up to 3 connected calendars within your chosen provider, allows more invitees per meeting, and removes ads. Current pricing and durations are shown in the App Store and Google Play before purchase.
+
+---
+
+## Frequently Asked Questions (English)
+
+### How do I get started?
+Download the CalendAIr app from the App Store or Google Play Store, sign up, connect your calendar (Google Calendar, Outlook, or Apple Calendar), connect with friends using invite codes in the Friends tab, and send your first scheduling prompt.
+
+### How do I prompt?
+CalendAIr needs two details: when you would like to meet (e.g., "Friday in the next 2 weeks") and how long (e.g., "for two hours"). Examples:
+- "Find a dinner slot for me and Jack on a Friday next month for about two hours."
+- "I want to grab a coffee with Jacky this week between 2 and 3 pm."
+
+### Does the AI have access to my calendar?
+No. The AI only interprets the text you type (for example "Friday afternoon next week") and turns it into time windows. It never receives details from your calendar. Finding the free slots is done by CalendAIr itself using only the free/busy times of your existing events. Titles, notes, locations, and attendee lists of existing events are not stored. Meetings you create in CalendAIr are stored so they can be shown to invitees and created in your calendar.
+
+### What is the minimum CalendAIr needs?
+Three things:
+1. From your sign-in: email address and name (with Sign in with Apple Hide My Email, only Apple's relay address).
+2. From your calendar: when your events start and end. Titles, notes, locations, and attendee lists are fetched from the provider API in memory but not stored.
+3. An invite code to connect you with someone.
+Additional data arises only through use (created meetings, push token if notifications are allowed, subscription status for Premium). Usage analytics and personalised ads run only with your consent.
+
+### Where is my data stored?
+Core servers are in the EU in Frankfurt am Main (Amazon Web Services), storing your account, friend connections, and meetings you create. Some features necessarily run through underlying providers and may involve processing outside the EU (calendar APIs via Google, Microsoft, or Apple; prompt parsing; push notifications via Google and Apple; ads via Google). Full processor and transfer details are documented in the Privacy Policy (https://calendair.de/privacy-policy.html#c3-transfers).
+
+### How does CalendAIr handle my data and advertising?
+CalendAIr does not sell personal data and never passes calendar content to advertising partners. Ads appear only in the free version, and personalised ads only run with your consent. You can disconnect your calendar and delete your account at any time.
+
+### Which platforms and calendars are supported?
+CalendAIr is available on iOS (Apple App Store) and Android (Google Play Store). You connect Google Calendar, Microsoft Outlook (Office 365), or Apple Calendar, and pick which calendars within that account count for availability.
+
+### How can I connect with friends?
+Go to the Friends tab and tap "Connect with Friend" to generate a single-use invite code to share, or enter a code you received in the "Invite Code" field. Create a new code for each friend.
+
+### Is the app free? What do 20 free prompts mean and when do they reset?
+Yes, CalendAIr is free to use. Free users get 20 prompts (each prompt is one request to find a slot), 1 connected calendar, and 1 invitee per meeting, with ads. The 20-prompt quota resets every 30 days.
+
+### What is included in the Premium subscription?
+Premium removes the monthly prompt limit, lets you connect up to 3 calendars within your provider account, lets you invite more people to a meeting, and removes ads.
+
+### Why do I have to connect my Google Calendar separately after signing up with Google?
+Signing up with Google only creates your CalendAIr account. Connecting Google Calendar is a separate, explicit permission step so you remain in full control and can revoke calendar access anytime in your profile.
+
+### How can I manage calendars, remove a friend, or delete my account?
+- Manage calendars: In the app under Profile.
+- Remove a friend: In the Friends tab, tap the three dots next to the friend and select "Remove Connection".
+- Delete account: In the app under Profile -> Delete account, or by email to support@calendair.de (see https://calendair.de/delete-account.html). Deleting your account does not remove events already synced to your calendar and does not cancel active App Store or Google Play subscriptions.
+
+---
+
+## Überblick und Häufige Fragen (Deutsch)
+
+### Was ist CalendAIr?
+CalendAIr ("Plan less. Meet more.") ist eine Terminplanungs-App für iOS und Android aus Deutschland (CalendAIr H.I. UG (haftungsbeschränkt), Düsseldorf). Mit einem Satz wie "Nächste Woche zwei Stunden Kaffee mit Sarah" prüft CalendAIr die verbundenen Kalender (Google Calendar, Microsoft Outlook oder Apple Calendar), schlägt freie Zeitfenster für alle Eingeladenen vor und trägt den Termin automatisch ein, sobald die erste eingeladene Person zusagt.
+
+### Datenschutz und KI-Trennung
+- Die KI sieht ausschließlich den einen Satz deiner Terminanfrage und macht daraus Zeitfenster. Deine Kalender, bestehenden Termine und eingeladenen Personen gehen nie an die KI.
+- Für Terminvorschläge nutzt CalendAIr nur Beginn und Ende deiner bestehenden Termine. Titel, Notizen, Orte und Teilnehmendenlisten werden nur im Arbeitsspeicher verarbeitet und nie in unseren Datenbanken gespeichert.
+- Unsere Server stehen in der EU (Frankfurt am Main, AWS). Zugangsdaten zu Kalendern werden zusätzlich verschlüsselt gespeichert.
+- Kein Datenverkauf, keine Weitergabe von Kalenderinhalten an Werbepartner. Werbung erscheint nur in der kostenlosen Version und personalisiert nur mit Einwilligung.
+
+### Kostenlos vs. Premium
+- **Kostenlos**: 20 Prompts alle 30 Tage, 1 verbundener Kalender, 1 eingeladene Person pro Meeting, mit Werbung.
+- **Premium**: Kein monatliches Prompt-Limit, bis zu 3 verbundene Kalender innerhalb deines Kontos, mehr Eingeladene pro Meeting, werbefrei.
+
+### Weitere deutsche Seiten
+- Startseite: https://calendair.de/de/
+- Häufige Fragen: https://calendair.de/de/faq.html
+- Datenschutzerklärung: https://calendair.de/de/datenschutzerklaerung.html
+- Nutzungsbedingungen: https://calendair.de/de/nutzungsbedingungen.html
+- Impressum: https://calendair.de/de/impressum.html
+- Konto löschen: https://calendair.de/de/konto-loeschen.html
+
+---
+
+## Company Details
+- Legal entity: CalendAIr H.I. UG (haftungsbeschränkt)
+- Address: Fährstraße 217, 40221 Düsseldorf, Germany
+- Represented by: Frederik Holz, Judith Ingenbleek
+- Commercial register: Amtsgericht Düsseldorf, HRB 114309
+- VAT ID: DE465884668
+- Email: support@calendair.de

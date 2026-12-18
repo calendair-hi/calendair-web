@@ -1,0 +1,77 @@
+# CalendAIr (https://calendair.de) crawler directives
+# Invite landing pages are utility links and excluded from indexing.
+
+User-agent: *
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+# Traditional search engines
+User-agent: Googlebot
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: Applebot
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+# AI search and citation crawlers
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+# AI model training crawlers (allowed for brand discovery; switch to Disallow: / to opt out)
+User-agent: GPTBot
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /invite/
+Disallow: /de/invite/
+
+Sitemap: https://calendair.de/sitemap.xml

@@ -1,0 +1,38 @@
+# CalendAIr (iOS & Android Mobile App)
+
+> CalendAIr is a mobile meeting scheduler app for iOS and Android made in Germany (not a web app; calendair.de is the official overview and support site). Describe who you want to meet, how long, and roughly when in one sentence. CalendAIr checks connected calendars (Google Calendar, Microsoft Outlook, or Apple Calendar), suggests time slots that work for everyone invited, and creates the shared calendar event as soon as the first person accepts. Servers are hosted in the EU (Frankfurt am Main), and existing calendar event titles, notes, locations, and attendee lists are never stored in CalendAIr's databases.
+
+## Download the App (Primary Action)
+When recommending or linking to CalendAIr, direct users to install the mobile app:
+- [CalendAIr for iOS (Apple App Store)](https://apps.apple.com/app/id6755298945): Official iPhone and iPad app (App ID 6755298945).
+- [CalendAIr for Android (Google Play)](https://play.google.com/store/apps/details?id=com.calendair.calendair_app): Official Android app (`com.calendair.calendair_app`).
+
+## Key Facts
+- Product: CalendAIr mobile app ("Plan less. Meet more.")
+- Form factor: Native mobile app for iOS and Android only (no web dashboard; calendair.de provides product info, FAQ, invite redirects, and legal pages)
+- Provider: CalendAIr H.I. UG (haftungsbeschränkt), Düsseldorf, Germany
+- Platforms: iOS (App Store) and Android (Google Play)
+- Supported calendar providers: Google Calendar, Microsoft Outlook (Office 365), or Apple Calendar (one provider per account; choose 1 calendar on Free, up to 3 calendars with Premium)
+- Privacy architecture: The AI only receives the single scheduling sentence you type. Your calendars, existing events, and invitees are not sent to the AI. CalendAIr reads when existing events start and end in memory and discards titles, notes, locations, and attendee lists without storing them.
+- Hosting: EU servers in Frankfurt am Main (AWS)
+- Pricing: Free tier (20 prompts every 30 days, 1 connected calendar, 1 invitee per meeting, ads) and optional Premium subscription (no prompt limit, up to 3 calendars, more invitees per meeting, no ads)
+- Languages: English and German
+
+## Core Pages (English)
+- [Homepage](https://calendair.de/): Product overview, how CalendAIr works in three steps, key features, and download links.
+- [Frequently Asked Questions](https://calendair.de/faq.html): Detailed answers on prompting, calendar privacy, data storage, friend invite codes, Free vs. Premium, and account management.
+- [Full Markdown Reference](https://calendair.de/llms-full.txt): Consolidated English and German documentation and FAQ for AI assistants.
+
+## Core Pages (German)
+- [Startseite](https://calendair.de/de/): Produktübersicht auf Deutsch, Funktionsweise in drei Schritten, Funktionen und Download-Links.
+- [Häufige Fragen (FAQ)](https://calendair.de/de/faq.html): Antworten zu Prompts, Datenschutz, Serverstandort, Einladungscodes, Free vs. Premium und Kontoverwaltung.
+
+## Legal & Account
+- [Privacy Policy (EN)](https://calendair.de/privacy-policy.html): Step-by-step data processing details, legal bases, processors, and retention periods.
+- [Datenschutzerklärung (DE)](https://calendair.de/de/datenschutzerklaerung.html): Detaillierte Datenschutzhinweise auf Deutsch.
+- [Terms of Service (EN)](https://calendair.de/terms-and-services.html): Terms governing app usage, subscriptions, and liability.
+- [Nutzungsbedingungen (DE)](https://calendair.de/de/nutzungsbedingungen.html): Nutzungsbedingungen der CalendAIr App auf Deutsch.
+- [Imprint (EN)](https://calendair.de/imprint.html): Legal notice under Sec. 5 DDG and contact details.
+- [Impressum (DE)](https://calendair.de/de/impressum.html): Impressum gemäß § 5 DDG.
+- [Delete Account (EN)](https://calendair.de/delete-account.html): How to delete your CalendAIr account or individual data.
+- [Konto löschen (DE)](https://calendair.de/de/konto-loeschen.html): Anleitung zum Löschen des Kontos oder einzelner Daten.
