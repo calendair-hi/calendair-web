@@ -5,9 +5,6 @@
     "https://play.google.com/store/apps/details?id=com.calendair.calendair_app";
   var isGerman =
     (document.documentElement.lang || "").toLowerCase().indexOf("de") === 0;
-  var APP_STORE = isGerman
-    ? "https://apps.apple.com/de/app/id6755298945"
-    : "https://apps.apple.com/app/id6755298945";
 
   var queryParams = new URLSearchParams(window.location.search);
   var fragmentParams = new URLSearchParams(
@@ -16,6 +13,35 @@
 
   var code = (queryParams.get("code") || "").trim().toUpperCase();
   var from = (fragmentParams.get("from") || "").trim();
+
+  var query = code ? "?code=" + encodeURIComponent(code) : "";
+  var fromHash = from ? "#from=" + encodeURIComponent(from) : "";
+
+  function prefersGerman() {
+    var langs =
+      Array.isArray(navigator.languages) && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || navigator.userLanguage || ""];
+    for (var i = 0; i < langs.length; i++) {
+      var lang = String(langs[i] || "").toLowerCase();
+      if (/^de(?:[-_]|$)/.test(lang)) return true;
+      if (/^en(?:[-_]|$)/.test(lang)) return false;
+    }
+    return false;
+  }
+
+  // Auto-redirect German-browser visitors from /invite/ to /de/invite/ unless they
+  // explicitly switched to English (?lang=en). Uses URL only (no cookies/storage)
+  // and keeps #from= in the fragment so the inviter name never reaches the host.
+  var forcedLang = (queryParams.get("lang") || "").toLowerCase();
+  if (!isGerman && forcedLang !== "en" && prefersGerman()) {
+    window.location.replace("/de/invite/" + query + fromHash);
+    return;
+  }
+
+  var APP_STORE = isGerman
+    ? "https://apps.apple.com/de/app/id6755298945"
+    : "https://apps.apple.com/app/id6755298945";
 
   var ok = document.getElementById("invite-ok");
   var missing = document.getElementById("invite-missing");
@@ -31,7 +57,9 @@
         var template =
           fromEl.getAttribute("data-from-template") ||
           "{from} wants to connect with you.";
-        fromEl.textContent = template.replace("{from}", from);
+        fromEl.textContent = template.replace("{from}", function () {
+          return from;
+        });
         fromEl.hidden = false;
       } else {
         fromEl.hidden = true;
@@ -59,20 +87,27 @@
     }
   });
 
-  // Language switch: rebuild with ?code= only. Never write `from` into the
-  // href (or any other request). Keep #from= by appending it on navigation.
-  var query = code ? "?code=" + encodeURIComponent(code) : "";
-  var fromHash = from ? "#from=" + encodeURIComponent(from) : "";
-
+  // Language switch: rebuild with ?code= (and lang=en for the English target so
+  // German browsers can still switch manually). Never write `from` into the href.
   document.querySelectorAll("[data-invite-path]").forEach(function (el) {
+    if (el.classList.contains("is-active")) {
+      el.addEventListener("click", function (e) {
+        e.preventDefault();
+      });
+      return;
+    }
     var path = el.getAttribute("data-invite-path");
-    el.setAttribute("href", path + query);
+    var switchQuery = query;
+    if (path === "/invite/") {
+      switchQuery = query ? query + "&lang=en" : "?lang=en";
+    }
+    el.setAttribute("href", path + switchQuery);
     if (!fromHash) return;
     el.addEventListener("click", function (e) {
       if (e.defaultPrevented || e.button !== 0) return;
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
-      window.location.assign(path + query + fromHash);
+      window.location.assign(path + switchQuery + fromHash);
     });
   });
 })();
