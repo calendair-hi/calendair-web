@@ -1265,6 +1265,39 @@ footer {
   color: var(--grey-medium);
 }
 
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--card);
+  background: var(--white);
+  color: var(--grey-dark);
+  transition: color var(--t-fast), border-color var(--t-fast), background-color var(--t-fast);
+}
+
+.footer-social a:hover {
+  color: var(--teal);
+  border-color: var(--teal);
+  background: var(--teal-05);
+  text-decoration: none;
+}
+
+.footer-social svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
 /* logo-with-slogan.svg carries "Plan Less. Meet More." as artwork,
    so it needs enough width for the slogan to stay legible */
 .footer-logo-img {
